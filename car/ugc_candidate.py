@@ -61,7 +61,7 @@ the repository's own esperanza/ is used; salvador >= 0.1.5 must be importable):
 
 Each instance is built and evaluated in a worker process with a time limit
 (--timeout, default 900 s); an instance that exceeds it is listed as
-skipped. Esperanza 0.1.7 runs in near-linear time; the integer program
+skipped. Esperanza 0.1.8 runs in near-linear time; the integer program
 (--ip-time, --ip-max-n) is usually the slowest step.
 
 Outputs (in car/results/):

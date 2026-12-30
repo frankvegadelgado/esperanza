@@ -1,6 +1,6 @@
 # Esperanza: Approximate Independent Set Solver
 
-**Current version:** v0.1.7 (uses Salvador v0.1.5)
+**Current version:** v0.1.8 (uses Salvador v0.1.5)
 
 ![Erbarme dich, mein Gott (Bach)](docs/greco.jpg)
 
@@ -99,7 +99,7 @@ Independent Set Found `4, 5`: Nodes `4`, and `5` constitute an optimal solution.
 ## Installation
 
 ```bash
-pip install esperanza==0.1.7
+pip install esperanza==0.1.8
 ```
 
 ## Execution

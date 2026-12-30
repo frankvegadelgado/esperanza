@@ -1,4 +1,4 @@
-# Version: v0.1.7
+# Version: v0.1.8
 # Modified on 31/10/2026
 # Author: Frank Vega
 
@@ -169,7 +169,7 @@ def find_independent_set(graph: nx.Graph,
     6. A final MaximizeSolution pass, O(n + m), so the output is a maximal
        independent set.
 
-    Version 0.1.6 removes the complement-clique phase of version 0.1.5,
+    Version 0.1.8 removes the complement-clique phase of version 0.1.5,
     which built the complement graph and cost O(n^3 log n + n^4 / w).
 
     Running time: O((n + m) alpha(n)) for fixed budgets, where alpha is the

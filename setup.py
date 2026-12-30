@@ -2,12 +2,12 @@ from pathlib import Path
 
 import setuptools
 
-VERSION = "0.1.7"
+VERSION = "0.1.8"
 
 NAME = "esperanza"
 
 INSTALL_REQUIRES = [
-    "salvador>=0.1.5"
+    "salvador>=0.1.8"
 ]
 
 setuptools.setup(

@@ -90,7 +90,7 @@ python car/ugc_candidate.py --timeout 0        # no per-instance time limit
 ```
 
 Each instance runs in a worker process with a time limit (`--timeout`, default
-900 s); instances over the limit are listed as skipped. Esperanza 0.1.7 runs in
+900 s); instances over the limit are listed as skipped. Esperanza 0.1.8 runs in
 near-linear time; the integer program (`--ip-time`, `--ip-max-n`) is usually
 the slowest step.
 
