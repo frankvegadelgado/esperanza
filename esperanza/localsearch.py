@@ -1,4 +1,4 @@
-# Version: v0.1.8
+# Version: v0.1.9
 # Created on 31/10/2026
 # Author: Frank Vega
 
@@ -12,7 +12,7 @@ no neighbour left in S is inserted greedily in ascending-degree order. The
 move is committed when the set grows, that is when it inserts at least k
 vertices besides u (a (k, k+1)-improvement), and undone otherwise.
 
-This is the restart of Esperanza 0.1.5 (insert u, drop its neighbours, grow to
+This is the restart of Esperanza 0.1.9 (insert u, drop its neighbours, grow to
 a maximal independent set) evaluated locally: when S is maximal, only the
 neighbours of the evicted vertices can become free, so the refill visits the
 two-hop neighbourhood of u instead of the whole graph. Committed moves are

@@ -2,12 +2,12 @@ from pathlib import Path
 
 import setuptools
 
-VERSION = "0.1.8"
+VERSION = "0.1.9"
 
 NAME = "esperanza"
 
 INSTALL_REQUIRES = [
-    "salvador>=0.1.8"
+    "salvador>=0.2.0"
 ]
 
 setuptools.setup(
@@ -17,7 +17,7 @@ setuptools.setup(
     url="https://github.com/frankvegadelgado/esperanza",
     project_urls={
         "Source Code": "https://github.com/frankvegadelgado/esperanza",
-        "Documentation Research": "https://dev.to/frank_vega_987689489099bf/the-esperanza-algorithm-4khe",
+        "Documentation Research": "https://github.com/frankvegadelgado/esperanza",
     },
     author="Frank Vega",
     author_email="vega.frank@gmail.com",

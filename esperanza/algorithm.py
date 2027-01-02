@@ -1,10 +1,10 @@
-# Version: v0.1.8
+# Version: v0.1.9
 # Modified on 31/10/2026
 # Author: Frank Vega
 
 import itertools
 import networkx as nx
-# Salvador (>= 0.1.5) supplies the vertex cover. Salvador guarantees a
+# Salvador (>= 0.2.0) supplies the vertex cover. Salvador guarantees a
 # 2-approximation for Minimum Vertex Cover: |C| <= 2 * tau(G).
 from salvador.algorithm import find_vertex_cover as salvador_vertex_cover
 from salvador.algorithm import refine_cover
@@ -147,7 +147,7 @@ def find_independent_set(graph: nx.Graph,
     Compute an approximate maximum independent set in near-linear time.
 
     The vertex cover C used by this function is computed by Salvador
-    (salvador >= 0.1.5), which guarantees a 2-approximation for Minimum
+    (salvador >= 0.2.0), which guarantees a 2-approximation for Minimum
     Vertex Cover, |C| <= 2 * tau(G). The incumbent starts at V - C (or a
     larger Caro-Wei set) and is only ever replaced by a larger independent
     set, so the returned set S satisfies |S| >= n - |C|, and the
@@ -159,7 +159,7 @@ def find_independent_set(graph: nx.Graph,
     2. Salvador cover C and its complement V - C, O((n + m) alpha(n)).
     3. Restarts: for every u in C and for a maximum-degree vertex, move u
        into V - C, evict its neighbours and grow to a maximal independent
-       set (the multi-restart loop of version 0.1.5), evaluated locally by
+       set (the multi-restart loop of version 0.2.0), evaluated locally by
        Salvador's refine_cover with work budget restart_budget * (n + m).
     4. Local restarts (esperanza.localsearch): chained (k, k+1)-improvements
        on the incumbent, budget local_restart_budget * (n + m).
@@ -169,7 +169,7 @@ def find_independent_set(graph: nx.Graph,
     6. A final MaximizeSolution pass, O(n + m), so the output is a maximal
        independent set.
 
-    Version 0.1.8 removes the complement-clique phase of version 0.1.5,
+    Version 0.1.9 removes the complement-clique phase of version 0.2.0,
     which built the complement graph and cost O(n^3 log n + n^4 / w).
 
     Running time: O((n + m) alpha(n)) for fixed budgets, where alpha is the
